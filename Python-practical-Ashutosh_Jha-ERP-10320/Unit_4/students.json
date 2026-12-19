@@ -1,0 +1,63 @@
+{
+    "summary": {
+        "mean_score": 63.6,
+        "minimum_score": 29.0,
+        "maximum_score": 92.0,
+        "count_by_branch": {
+            "Commerce": 4,
+            "Science": 3,
+            "Arts": 3
+        }
+    },
+    "filtered_records": [
+        {
+            "ID": 1,
+            "Name": "Asha",
+            "Branch": "Commerce",
+            "Score": 88.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 2,
+            "Name": "Ravi",
+            "Branch": "Science",
+            "Score": 76.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 3,
+            "Name": "Neha",
+            "Branch": "Commerce",
+            "Score": 92.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 4,
+            "Name": "Aman",
+            "Branch": "Arts",
+            "Score": 55.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 6,
+            "Name": "Kabir",
+            "Branch": "Commerce",
+            "Score": 67.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 7,
+            "Name": "Mira",
+            "Branch": "Arts",
+            "Score": 81.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 10,
+            "Name": "Arjun",
+            "Branch": "Arts",
+            "Score": 73.0,
+            "Status": "Pass"
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+--- SUBJECT AVERAGES ---
+English      76.35
+Python       79.95
+Accounts     77.60
+Economics    78.45
+Business     81.80
+dtype: float64
+
+--- STUDENT RESULTS ---
+         Name  Total  Percentage Grade
+0    Student1    399        79.8     A
+1    Student2    440        88.0     A
+2    Student3    352        70.4     A
+3    Student4    461        92.2     A
+4    Student5    301        60.2     B
+5    Student6    376        75.2     A
+6    Student7    453        90.6     A
+7    Student8    325        65.0     B
+8    Student9    476        95.2     A
+9   Student10    369        73.8     A
+10  Student11    421        84.2     A
+11  Student12    301        60.2     B
+12  Student13    395        79.0     A
+13  Student14    454        90.8     A
+14  Student15    338        67.6     B
+15  Student16    431        86.2     A
+16  Student17    371        74.2     A
+17  Student18    351        70.2     A
+18  Student19    473        94.6     A
+19  Student20    396        79.2     A
+
+Grade counts:
+Grade
+A    16
+B     4
+F     0
+C     0
+D     0
+Name: count, dtype: int64
+
+Saved three chart PNG files and student_performance.csv

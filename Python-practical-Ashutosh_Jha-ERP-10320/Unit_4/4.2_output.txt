@@ -1,0 +1,3 @@
+Enter minimum score threshold (0-100): Summary: {'mean_score': 63.6, 'minimum_score': 29.0, 'maximum_score': 92.0, 'count_by_branch': {'Commerce': 4, 'Science': 3, 'Arts': 3}}
+Records meeting threshold: 7
+Created students.csv, students.json, students.xml and students.html

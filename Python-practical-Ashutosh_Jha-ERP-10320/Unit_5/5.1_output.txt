@@ -1,0 +1,89 @@
+--- ORIGINAL DATA ---
+    Order_ID        Date Region     Category   Product  Units_Sold  Unit_Price
+0       1001  2026-01-02  North         Food      Rice         5.0          60
+1       1002  2026-01-03  South     Clothing     Shirt         2.0         500
+2       1003  2026-01-04   East         Food       Oil         NaN         150
+3       1004  2026-01-05   West  Electronics     Mouse         4.0         300
+4       1005  2026-01-06  North     Clothing     Jeans         2.0         900
+5       1006  2026-01-07  South         Food     Flour         6.0          45
+6       1007  2026-01-08   East  Electronics  Keyboard         2.0         700
+7       1008  2026-01-09   None         Food       Tea         4.0         120
+8       1009  2026-01-10  North  Electronics   Speaker         1.0        1500
+9       1010  2026-01-11  South     Clothing    Jacket         1.0        1200
+10      1011  2026-01-12   East         Food     Sugar         5.0          50
+11      1012  2026-01-13   West  Electronics    Webcam         2.0        1100
+12      1013  2026-01-14  North         Food    Coffee         3.0         250
+13      1014  2026-01-15  South  Electronics   Monitor         1.0        8000
+14      1015  2026-01-16   East     Clothing     Shoes         2.0        1400
+15      1001  2026-01-02  North         Food      Rice         5.0          60
+16      1002  2026-01-03  South     Clothing     Shirt         2.0         500
+
+--- CLEANED DATA ---
+    Order_ID        Date Region  ... Units_Sold Unit_Price  Total_Sales
+0       1001  2026-01-02  North  ...        5.0         60        300.0
+1       1002  2026-01-03  South  ...        2.0        500       1000.0
+2       1003  2026-01-04   East  ...        2.0        150        300.0
+3       1004  2026-01-05   West  ...        4.0        300       1200.0
+4       1005  2026-01-06  North  ...        2.0        900       1800.0
+5       1006  2026-01-07  South  ...        6.0         45        270.0
+6       1007  2026-01-08   East  ...        2.0        700       1400.0
+7       1008  2026-01-09   East  ...        4.0        120        480.0
+8       1009  2026-01-10  North  ...        1.0       1500       1500.0
+9       1010  2026-01-11  South  ...        1.0       1200       1200.0
+10      1011  2026-01-12   East  ...        5.0         50        250.0
+11      1012  2026-01-13   West  ...        2.0       1100       2200.0
+12      1013  2026-01-14  North  ...        3.0        250        750.0
+13      1014  2026-01-15  South  ...        1.0       8000       8000.0
+14      1015  2026-01-16   East  ...        2.0       1400       2800.0
+
+[15 rows x 8 columns]
+
+Using loc (North region):
+    Order_ID  Product  Total_Sales
+0       1001     Rice        300.0
+4       1005    Jeans       1800.0
+8       1009  Speaker       1500.0
+12      1013   Coffee        750.0
+
+Using iloc (first five rows):
+   Order_ID        Date Region  ... Units_Sold Unit_Price  Total_Sales
+0      1001  2026-01-02  North  ...        5.0         60        300.0
+1      1002  2026-01-03  South  ...        2.0        500       1000.0
+2      1003  2026-01-04   East  ...        2.0        150        300.0
+3      1004  2026-01-05   West  ...        4.0        300       1200.0
+4      1005  2026-01-06  North  ...        2.0        900       1800.0
+
+[5 rows x 8 columns]
+
+--- GROUPED BY REGION ---
+            sum    mean  count
+Region                        
+East     5230.0  1046.0      5
+North    4350.0  1087.5      4
+South   10470.0  2617.5      4
+West     3400.0  1700.0      2
+
+--- GROUPED BY CATEGORY ---
+                 sum         mean  count
+Category                                
+Clothing      6800.0  1700.000000      4
+Electronics  14300.0  2860.000000      5
+Food          2350.0   391.666667      6
+
+--- DESCRIPTIVE STATISTICS ---
+           Order_ID        Date Region  ... Units_Sold   Unit_Price  Total_Sales
+count     15.000000          15     15  ...  15.000000    15.000000    15.000000
+unique          NaN          15      4  ...        NaN          NaN          NaN
+top             NaN  2026-01-02   East  ...        NaN          NaN          NaN
+freq            NaN           1      5  ...        NaN          NaN          NaN
+mean    1008.000000         NaN    NaN  ...   2.800000  1085.000000  1563.333333
+std        4.472136         NaN    NaN  ...   1.612452  1981.145953  1935.719381
+min     1001.000000         NaN    NaN  ...   1.000000    45.000000   250.000000
+25%     1004.500000         NaN    NaN  ...   2.000000   135.000000   390.000000
+50%     1008.000000         NaN    NaN  ...   2.000000   500.000000  1200.000000
+75%     1011.500000         NaN    NaN  ...   4.000000  1150.000000  1650.000000
+max     1015.000000         NaN    NaN  ...   6.000000  8000.000000  8000.000000
+
+[11 rows x 8 columns]
+
+Saved cleaned_sales.csv
